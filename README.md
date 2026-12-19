@@ -4,10 +4,10 @@ A collection of small, standalone programs, calculators, and command-line tools 
 
 ## 📂 Projects
 
-| Project | Description | Key Concepts |
+| Project | Description | Chapter |
 | :--- | :--- | :--- |
-| **[Anime Power Level Calculator](./anime-power-level/)** | Calculates a character's overall power level from Strength, Speed, Durability, and Intelligence stats. | `<math.h>`, CLI I/O, floating-point math |
-| **[Project Name 2](./project-2/)** | *Brief description of what the program does.* | *Pointers, structs, file I/O, etc.* |
+| **[Anime Power Level Calculator](./Anime-Character-Stat-Calculator/)** | Calculates a character's overall power level from Strength, Speed, Durability, and Intelligence stats. | 1 - 4 |
+| **[Anime Tournament Simulator](./Anime-Tournament-Simulator/)** | *Implements a loop and conditionals to calculate the winner of a battle and the dfficulty of the win.* | 1 - 6 |
 | **[Project Name 3](./project-3/)** | *Brief description of what the program does.* | *Dynamic memory, algorithms, etc.* |
 
 ## 🚀 Getting Started
