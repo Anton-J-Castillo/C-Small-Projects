@@ -1,6 +1,7 @@
 # C Mini-Projects 🛠️
 
 A collection of small, standalone programs, calculators, and command-line tools written in **C**. Each project explores core programming concepts, mathematical modeling, memory management, and standard library functions.
+I did this while using C Programming: A Modern Approach to practice what I learned.
 
 ## 📂 Projects
 
@@ -8,7 +9,7 @@ A collection of small, standalone programs, calculators, and command-line tools 
 | :--- | :--- | :--- |
 | **[Anime Power Level Calculator](./Anime-Character-Stat-Calculator/)** | Calculates a character's overall power level from Strength, Speed, Durability, and Intelligence stats. | 1 - 4 |
 | **[Anime Tournament Simulator](./Anime-Tournament-Simulator/)** | *Implements a loop and conditionals to calculate the winner of a battle and the dfficulty of the win.* | 1 - 6 |
-| **[Project Name 3](./project-3/)** | *Brief description of what the program does.* | *Dynamic memory, algorithms, etc.* |
+| **[Card-Deck-Simulator](./Card-Deck-Simulator/)** | *Simulates drawing cards from a deck.* | 7-8 |
 
 ## 🚀 Getting Started
 
