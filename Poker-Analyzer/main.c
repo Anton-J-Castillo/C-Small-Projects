@@ -1,3 +1,5 @@
+/* Later Add Ranking Hands and Detecting special cases like royal flush*/
+
 #include <stdio.h>
 #include <stdbool.h>
 #include <stdlib.h>
