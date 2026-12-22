@@ -107,24 +107,23 @@ void displayLoadout(bool equippedGear[], int totalAttack, int totalDefense, int 
 
 void addEquipment(int equipment, bool equippedGear[], bool *equippedSword, bool *equippedArmor)  {
 
-  if(equipment >= 1 && equipment <= 3) {
-    if (!equippedGear[equipment - 1]) {
+  if (equipment >= 1 && equipment <= 3) {
+    if (*equippedSword) {
+      printf("\nYou already have a weapon equipped!\n");
+    } else if (!equippedGear[equipment - 1]) {
       equippedGear[equipment - 1] = true;
       *equippedSword = true;
       printf("\nEquipped weapon!\n");
-    } else {
-     printf("\nYou Already Equipped A Weapon!\n");
     }
-  }
-  else if(equipment >= 4 && equipment <= 6) {
-    if (!equippedGear[equipment - 1]) {
+  } else if (equipment >= 4 && equipment <= 6) {
+    if (*equippedArmor) {
+      printf("\nYou already have armor equipped!\n");
+    } else if (!equippedGear[equipment - 1]) {
       equippedGear[equipment - 1] = true;
       *equippedArmor = true;
-      printf("\nEquipped Armor!\n");
-    } else {
-     printf("\nYou Already Equipped Armor!\n");
+      printf("\nEquipped armor!\n");
     }
-  }         
+  }
   
 }
 
