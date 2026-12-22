@@ -1,3 +1,5 @@
+// Task: Update to add Tied Scores
+
 #include <stdio.h>
 #include <stdlib.h>
 
