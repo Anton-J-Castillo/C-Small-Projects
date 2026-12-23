@@ -1,3 +1,5 @@
+/*Add A Way to Identify Strongest and Weakest Creatures*/
+
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
